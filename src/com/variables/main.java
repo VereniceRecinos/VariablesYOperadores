@@ -2,7 +2,7 @@ package com.variables;
 
 import java.util.Scanner;
 
-public class DeclaracionDeVariables {
+public class main {
 
 	public static void main(String[] args) {
 		
